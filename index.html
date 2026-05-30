@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta
+      name="description"
+      content="Кованые изделия из металла и дерева: скамейки, столы, навесы, перила и декоративные элементы под заказ."
+    >
+    <title>Кузня Мастер | Кованые изделия из металла и дерева</title>
+    <link rel="preconnect" href="https://images.unsplash.com">
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="logo" href="#top" aria-label="Кузня Мастер — на главную">
+        <span class="logo__mark">КМ</span>
+        <span class="logo__text">Кузня Мастер</span>
+      </a>
+
+      <nav class="site-nav" aria-label="Основная навигация">
+        <a href="#catalog">Товары</a>
+        <a href="#benefits">Преимущества</a>
+        <a href="#contacts">Контакты</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero__slider" aria-label="Примеры кованых изделий">
+          <div class="hero__slide hero__slide--active">
+            <img id="hero-image" src="" alt="">
+          </div>
+          <div class="hero__overlay"></div>
+        </div>
+
+        <div class="hero__content">
+          <p class="eyebrow">Кованые изделия под заказ</p>
+          <h1 id="hero-title">Скамейки, столы и элементы декора из металла и дерева</h1>
+          <p class="hero__lead">
+            Изготавливаем прочные и выразительные изделия для дома, сада, кафе и общественных пространств.
+            Подбираем размеры, цвет, породу дерева и декоративные элементы под ваш проект.
+          </p>
+          <div class="hero__actions">
+            <a class="button button--primary" href="#catalog">Просмотр товаров</a>
+            <a class="button button--ghost" href="#contacts">Получить консультацию</a>
+          </div>
+          <div class="hero__meta" aria-live="polite">
+            <strong id="hero-caption">Авторские изделия</strong>
+            <span id="hero-description">Металл, дерево и аккуратная ручная работа.</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="section intro" aria-label="О компании">
+        <div>
+          <p class="eyebrow">Для частных и коммерческих объектов</p>
+          <h2>Красивые изделия, рассчитанные на ежедневную эксплуатацию</h2>
+        </div>
+        <p>
+          Мы объединяем горячую ковку, надежный металлический каркас и натуральное дерево.
+          Каждое изделие можно адаптировать по размеру, цвету, комплектации и стилю.
+        </p>
+      </section>
+
+      <section id="catalog" class="section catalog" aria-labelledby="catalog-title">
+        <div class="section__heading">
+          <p class="eyebrow">Каталог</p>
+          <h2 id="catalog-title">Популярные товары</h2>
+          <p>
+            Количество товаров, характеристики и цены задаются в файле
+            <code>data/products.js</code>, поэтому витрину легко обновлять без изменения разметки.
+          </p>
+        </div>
+
+        <div id="category-tabs" class="category-tabs" role="tablist" aria-label="Категории товаров"></div>
+        <div id="products-grid" class="products-grid" aria-live="polite"></div>
+      </section>
+
+      <section id="benefits" class="section benefits" aria-labelledby="benefits-title">
+        <div class="section__heading">
+          <p class="eyebrow">Почему выбирают нас</p>
+          <h2 id="benefits-title">Надежность, эстетика и удобство заказа</h2>
+        </div>
+
+        <div class="benefits__grid">
+          <article class="benefit-card">
+            <span>01</span>
+            <h3>Индивидуальные размеры</h3>
+            <p>Адаптируем изделия под участок, интерьер, террасу, входную группу или коммерческую площадку.</p>
+          </article>
+          <article class="benefit-card">
+            <span>02</span>
+            <h3>Практичные материалы</h3>
+            <p>Используем прочный металл, защитные покрытия и древесину, рассчитанную на внешнюю среду.</p>
+          </article>
+          <article class="benefit-card">
+            <span>03</span>
+            <h3>Готовность к монтажу</h3>
+            <p>Продумываем крепления, доставку и установку, чтобы изделие сразу было готово к использованию.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="contacts" class="section contacts" aria-labelledby="contacts-title">
+        <div>
+          <p class="eyebrow">Связаться</p>
+          <h2 id="contacts-title">Обсудим изделие для вашего проекта</h2>
+          <p>
+            Напишите нам, какие размеры, стиль и назначение изделия вам нужны. Мы подготовим расчет и варианты исполнения.
+          </p>
+        </div>
+
+        <div class="contact-card">
+          <a href="tel:+70000000000">+7 (000) 000-00-00</a>
+          <a href="mailto:orders@example.com">orders@example.com</a>
+          <span>Ежедневно с 9:00 до 20:00</span>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <span>© <span id="year"></span> Кузня Мастер</span>
+      <a href="#top">Наверх</a>
+    </footer>
+
+    <script src="data/products.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
