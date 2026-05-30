@@ -27,25 +27,34 @@
     return `${count} товаров`;
   }
 
-  function setHeroSlide(index) {
+  function applyHeroSlide(slide) {
+    heroImage.src = slide.image;
+    heroImage.alt = slide.alt;
+    heroCaption.textContent = slide.title;
+    heroDescription.textContent = slide.description;
+  }
+
+  function setHeroSlide(index, withTransition = true) {
     if (!data.heroSlides.length) {
       return;
     }
 
     const slide = data.heroSlides[index];
+    if (!withTransition) {
+      applyHeroSlide(slide);
+      return;
+    }
+
     heroImage.classList.add("is-changing");
 
     window.setTimeout(() => {
-      heroImage.src = slide.image;
-      heroImage.alt = slide.alt;
-      heroCaption.textContent = slide.title;
-      heroDescription.textContent = slide.description;
+      applyHeroSlide(slide);
       heroImage.classList.remove("is-changing");
     }, 350);
   }
 
   function startHeroSlider() {
-    setHeroSlide(activeSlide);
+    setHeroSlide(activeSlide, false);
 
     if (data.heroSlides.length < 2) {
       return;
